@@ -1,4 +1,4 @@
-# 🎯 AI Habit Tracker
+# AI Habit Tracker
 
 An AI-powered Habit Tracking Web Application built with **FastAPI**, **React**, **JWT Authentication**, and **Google Gemini AI**.
 
@@ -6,9 +6,9 @@ Users can create habits, track daily progress, analyze consistency, view habit s
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🔐 Authentication
+### Authentication
 
 - User Registration
 - User Login
@@ -18,7 +18,7 @@ Users can create habits, track daily progress, analyze consistency, view habit s
 
 ---
 
-### 🎯 Habit Management
+### Habit Management
 
 - Create Habit
 - View All Habits
@@ -33,7 +33,7 @@ Each habit contains:
 
 ---
 
-### 📝 Habit Logging
+### Habit Logging
 
 Users can:
 
@@ -44,7 +44,7 @@ Users can:
 
 ---
 
-### 📊 Analytics Dashboard
+### Analytics Dashboard
 
 Provides:
 
@@ -56,7 +56,7 @@ Provides:
 
 ---
 
-### 📈 Habit Analytics
+### Habit Analytics
 
 Per-habit statistics:
 
@@ -73,7 +73,7 @@ Built with Recharts.
 
 ---
 
-### 🤖 AI Habit Reports
+### AI Habit Reports
 
 Uses Google Gemini AI to generate personalized reports based on user activity.
 
@@ -91,7 +91,7 @@ Example:
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 ### Backend
 
