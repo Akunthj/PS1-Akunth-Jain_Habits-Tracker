@@ -11,6 +11,7 @@ from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from typing import Optional
 import google.generativeai as genai
 import os
+from dotenv import load_dotenv
 
 SECRET_KEY = "my_super_secret_key"
 ALGORITHM = "HS256"
@@ -329,8 +330,8 @@ def get_dashboard(db:Session=Depends(get_db),current_user:User=Depends(get_user)
         "best_success_rate":round(best_rate,2)
     }
 
-
-GEMINI_API_KEY="YOUR_API_KEY"
+load_dotenv()
+GEMINI_API_KEY=os.environ.get("GEMINI_API_KEY","")
 genai.configure(api_key=GEMINI_API_KEY)
 model=genai.GenerativeModel("gemini-2.5-flash")
 
